@@ -1,0 +1,46 @@
+{
+  "tenants": {
+    "empresa-a": {
+      "enabled": true,
+      "features": {
+        "advancedReports": true
+      }
+    },
+    "empresa-b": {
+      "enabled": true,
+      "features": {
+        "advancedReports": false
+      }
+    }
+  },
+  "permissions": {
+    "empresa-a": {
+      "ADMIN": {
+        "invoice": {
+          "read": true,
+          "create": true,
+          "delete": true,
+          "approve": true
+        }
+      },
+      "USER": {
+        "invoice": {
+          "read": true
+        }
+      }
+    },
+    "empresa-b": {
+      "MANAGER": {
+        "invoice": {
+          "read": true,
+          "approve": true
+        }
+      },
+      "USER": {
+        "invoice": {
+          "read": true
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "input": {
+    "tenant": "empresa-a",
+    "user": {
+      "id": "u2",
+      "roles": ["USER"]
+    },
+    "resource": {
+      "tenant": "empresa-b",
+      "type": "invoice",
+      "owner": "u3"
+    },
+    "action": "delete"
+  }
+}   
